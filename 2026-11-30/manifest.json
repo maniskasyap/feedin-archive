@@ -1,0 +1,40 @@
+{
+  "run_date": "2026-11-30",
+  "design_version": "gtm_v1",
+  "input_file": "out/selected/2026-11-30.json",
+  "input_hash": "cfdcc414cc83c09e",
+  "cards": [
+    {
+      "category": "Commercial Apps",
+      "filename": "01-commercial-apps.png",
+      "no_signal": false,
+      "headline": "Inside the exploding coding data market",
+      "bullet_count": 3,
+      "source_domain": "latent.space"
+    },
+    {
+      "category": "Markets",
+      "filename": "02-markets.png",
+      "no_signal": false,
+      "headline": "SpaceX-Tesla merger faces EU, China scrutiny",
+      "bullet_count": 3,
+      "source_domain": "techmeme.com"
+    },
+    {
+      "category": "Builders",
+      "filename": "03-builders.png",
+      "no_signal": false,
+      "headline": "AWS Trainium3 inference and microarchitecture deep dive",
+      "bullet_count": 3,
+      "source_domain": "newsletter.semianalysis.com"
+    },
+    {
+      "category": "Early Birds",
+      "filename": "04-early-birds.png",
+      "no_signal": false,
+      "headline": "Claude and I found a dwarf planet candidate",
+      "bullet_count": 3,
+      "source_domain": "joshuawolk.com"
+    }
+  ]
+}
