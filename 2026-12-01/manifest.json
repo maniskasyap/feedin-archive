@@ -1,0 +1,40 @@
+{
+  "run_date": "2026-12-01",
+  "design_version": "gtm_v1",
+  "input_file": "out/selected/2026-12-01.json",
+  "input_hash": "78683cf982b7173f",
+  "cards": [
+    {
+      "category": "Commercial Apps",
+      "filename": "01-commercial-apps.png",
+      "no_signal": false,
+      "headline": "Netomi opens agentic web for enterprises",
+      "bullet_count": 3,
+      "source_domain": "openai.com"
+    },
+    {
+      "category": "Markets",
+      "filename": "02-markets.png",
+      "no_signal": false,
+      "headline": "Hut 8 signs 18-year $7.2B AI lease",
+      "bullet_count": 3,
+      "source_domain": "techmeme.com"
+    },
+    {
+      "category": "Builders",
+      "filename": "03-builders.png",
+      "no_signal": false,
+      "headline": "Post-quantum cryptography remains safe",
+      "bullet_count": 3,
+      "source_domain": "blog.cloudflare.com"
+    },
+    {
+      "category": "Early Birds",
+      "filename": "04-early-birds.png",
+      "no_signal": false,
+      "headline": "Orthogonal: data marketplace for agents",
+      "bullet_count": 3,
+      "source_domain": "producthunt.com"
+    }
+  ]
+}
