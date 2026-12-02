@@ -1,0 +1,40 @@
+{
+  "run_date": "2026-12-02",
+  "design_version": "gtm_v1",
+  "input_file": "out/selected/2026-12-02.json",
+  "input_hash": "8650944812ac188c",
+  "cards": [
+    {
+      "category": "Commercial Apps",
+      "filename": "01-commercial-apps.png",
+      "no_signal": false,
+      "headline": "OpenAI Salesforce add workflows to ChatGPT dots",
+      "bullet_count": 3,
+      "source_domain": "openai.com"
+    },
+    {
+      "category": "Markets",
+      "filename": "02-markets.png",
+      "no_signal": false,
+      "headline": "Google invests $17B in Georgia data center campus",
+      "bullet_count": 3,
+      "source_domain": "techmeme.com"
+    },
+    {
+      "category": "Builders",
+      "filename": "03-builders.png",
+      "no_signal": false,
+      "headline": "NSA urges immediate post-quantum cryptography transition",
+      "bullet_count": 3,
+      "source_domain": "nsa.gov"
+    },
+    {
+      "category": "Early Birds",
+      "filename": "04-early-birds.png",
+      "no_signal": false,
+      "headline": "Datasette adds large CSV import feature",
+      "bullet_count": 3,
+      "source_domain": "simonwillison.net"
+    }
+  ]
+}
