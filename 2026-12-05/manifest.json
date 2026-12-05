@@ -1,0 +1,40 @@
+{
+  "run_date": "2026-12-05",
+  "design_version": "gtm_v1",
+  "input_file": "out/selected/2026-12-05.json",
+  "input_hash": "f3896598741dd315",
+  "cards": [
+    {
+      "category": "Commercial Apps",
+      "filename": "01-commercial-apps.png",
+      "no_signal": false,
+      "headline": "California public agencies get ChatGPT Enterprise",
+      "bullet_count": 3,
+      "source_domain": "openai.com"
+    },
+    {
+      "category": "Markets",
+      "filename": "02-markets.png",
+      "no_signal": false,
+      "headline": "SEC applies governance principles to AI reporting",
+      "bullet_count": 3,
+      "source_domain": "sec.gov"
+    },
+    {
+      "category": "Builders",
+      "filename": "03-builders.png",
+      "no_signal": false,
+      "headline": "Qwen 4 brings on-device intelligence",
+      "bullet_count": 3,
+      "source_domain": "huggingface.co"
+    },
+    {
+      "category": "Early Birds",
+      "filename": "04-early-birds.png",
+      "no_signal": false,
+      "headline": "OpenAI Dot made an unprompted discovery",
+      "bullet_count": 3,
+      "source_domain": "echo.ls"
+    }
+  ]
+}
